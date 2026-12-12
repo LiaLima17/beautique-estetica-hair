@@ -89,6 +89,20 @@ p { margin: 0; }
   align-items: center;
   gap: 36px;
 }
+.brand {
+  text-decoration: none;
+  display: inline-flex;
+  align-items: center;
+  gap: 14px;
+  flex-shrink: 0;
+}
+.brand-logo {
+  width: 52px;
+  height: 52px;
+  object-fit: contain;
+  flex-shrink: 0;
+}
+.brand-logo-footer { width: 68px; height: 68px; }
 .wordmark {
   text-decoration: none;
   display: inline-flex;
@@ -694,6 +708,9 @@ p { margin: 0; }
   .preview-bar { font-size: 0.72rem; }
   .header-inner { padding: 13px 18px; }
   .wordmark-name { font-size: 1.65rem; }
+  .brand { gap: 10px; }
+  .brand-logo { width: 44px; height: 44px; }
+  .brand-logo-footer { width: 60px; height: 60px; }
   .header-actions .btn-primary { padding: 10px 16px; }
   .hero { padding: 44px 18px 64px; }
   .hero-watermark { display: none; }

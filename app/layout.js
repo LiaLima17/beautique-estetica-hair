@@ -2,6 +2,7 @@ import Header from "../components/Header";
 import Footer from "../components/Footer";
 import WhatsAppFloat from "../components/WhatsAppFloat";
 import { BUSINESS } from "../lib/data";
+import { LOGO_SRC } from "../lib/logo";
 import "./globals.css";
 
 export const metadata = {
@@ -12,6 +13,7 @@ export const metadata = {
   description:
     "Estética corporal e facial, salão de beleza e Dia da Noiva & Spa em Itapeva/SP. Agendamento pelo WhatsApp.",
   robots: { index: false, follow: false },
+  icons: { icon: LOGO_SRC, apple: LOGO_SRC },
 };
 
 export default function RootLayout({ children }) {

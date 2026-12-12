@@ -61,8 +61,10 @@ Confirmar com a Li antes de abordar, para não chamar no perfil errado.
 - Horário de funcionamento. Uma listagem pública de local mostra
   8h às 21h todos os dias, mas não veio do perfil oficial, então o site
   diz "horário a confirmar".
-- Logo oficial e cores oficiais da marca. O nome no site é tipografia
-  da prévia, não é a logo delas.
+- Cores oficiais da marca além da logo. A logo oficial foi enviada pela
+  Li em 2026-12-12 e está no header, no footer e no favicon
+  (`public/images/logo.png`, embutida em `lib/logo.js` para o push de
+  texto; fundo preto removido, sem redesenhar a arte).
 - Lista completa de procedimentos, duração e preços. O site só usa as
   três categorias confirmadas na bio mais Dia da Noiva & Spa.
 - Pacotes do Dia da Noiva e o que está incluído.

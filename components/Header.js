@@ -4,6 +4,7 @@ import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useEffect, useState } from "react";
 import { BUSINESS, NAV, whatsappLink } from "../lib/data";
+import { LOGO_SRC } from "../lib/logo";
 
 export default function Header() {
   const pathname = usePathname();
@@ -22,9 +23,13 @@ export default function Header() {
   return (
     <header className={`site-header${scrolled ? " is-scrolled" : ""}`}>
       <div className="header-inner">
-        <Link href="/" className="wordmark" aria-label="Beautique, página inicial">
-          <span className="wordmark-name">Beautique</span>
-          <span className="wordmark-sub">estética &amp; hair</span>
+        <Link href="/" className="brand" aria-label="Beautique, página inicial">
+          {/* eslint-disable-next-line @next/next/no-img-element */}
+          <img className="brand-logo" src={LOGO_SRC} alt="" width="52" height="52" />
+          <span className="wordmark">
+            <span className="wordmark-name">Beautique</span>
+            <span className="wordmark-sub">estética &amp; hair</span>
+          </span>
         </Link>
 
         <nav className="main-nav" aria-label="Navegação principal">

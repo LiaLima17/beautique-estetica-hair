@@ -21,12 +21,19 @@ Rotas: `/`, `/servicos`, `/dia-da-noiva`, `/sobre`, `/contato`.
 Todas estáticas, build funciona sem fotos reais: a arte da peônia é SVG/CSS
 ilustrativo, para trocar pelas fotos oficiais depois (`public/images/`).
 
-## Direção visual (proposta, cores da marca a confirmar)
+## Direção visual (paleta da logo oficial da Beautique)
 
-- Marfim quente `#FAF6F1`, fundo principal
-- Peônia rosé `#D9A7B0` / `#C98A9A`, hero e destaques
-- Vinho profundo `#4A2436`, texto, contraste e footer
-- Dourado champanhe `#C6A15B`, filetes finos e detalhes
+Cores amostradas da logo oficial enviada pela Li em 2026-12-12
+(círculo rosa, B branco), com tons derivados para fundo e contraste:
+
+- Rosa principal da logo `#D29499`, hero, peônia e destaques
+- Rosa claro da logo `#D9A0A7`, detalhes e texto grande sobre fundo escuro
+- Rosa bem claro derivado `#FAF0F1` / `#F7E8EA`, fundos de seção
+- Marfim quente `#FDF9F7`, fundo principal
+- Rosé profundo derivado `#6E3540` / `#7A3E47`, texto, botões e footer
+  (contraste conferido sobre marfim e rosa claro)
+- Dourado champanhe `#C6A15B`, só filetes finos e detalhes, como no
+  espaço e nas artes da Beautique
 - Títulos em Cormorant Garamond, texto em Manrope
 - Peônia que abre no scroll, inspirada na referência BLOOM que a Li guardou
   (Ascenta Studio, peônia rosa abrindo e revelando o produto). Inspiração
@@ -48,8 +55,8 @@ Fonte principal: perfil oficial no Instagram, consultado direto.
 - Nenhum site próprio encontrado: o campo de site do perfil é o grupo
   de WhatsApp.
 - Posts públicos mostram espaço claro com dourado, espelhos em arco e
-  mural floral, e artes em rosa suave com dourado. Combina com a paleta
-  proposta, mas a cor oficial da marca continua a confirmar.
+  mural floral, e artes em rosa suave com dourado, na mesma família
+  do rosa da logo oficial.
 
 Atenção: o handle antigo `@danielesilva.beautycenter`, que estava na
 análise anterior, não retornou perfil na consulta de 2026-12-12. Tudo
@@ -61,7 +68,7 @@ Confirmar com a Li antes de abordar, para não chamar no perfil errado.
 - Horário de funcionamento. Uma listagem pública de local mostra
   8h às 21h todos os dias, mas não veio do perfil oficial, então o site
   diz "horário a confirmar".
-- Cores oficiais da marca além da logo. A logo oficial foi enviada pela
+- A logo oficial foi enviada pela
   Li em 2026-12-12 e está no header, no footer e no favicon
   (`public/images/logo.png`, embutida em `lib/logo.js` para o push de
   texto; fundo preto removido, sem redesenhar a arte).

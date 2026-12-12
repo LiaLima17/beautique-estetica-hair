@@ -55,9 +55,9 @@ export default function Peony({ className = "" }) {
       <svg viewBox="0 0 400 400" role="presentation" focusable="false">
         <defs>
           <radialGradient id="peony-core" cx="50%" cy="62%" r="55%">
-            <stop offset="0%" stopColor="#F6DFD8" />
-            <stop offset="55%" stopColor="#D9A7B0" />
-            <stop offset="100%" stopColor="#C98A9A" />
+            <stop offset="0%" stopColor="#FAF0F1" />
+            <stop offset="55%" stopColor="#D9A0A7" />
+            <stop offset="100%" stopColor="#D29499" />
           </radialGradient>
         </defs>
         {petals.map((petal, index) => (
